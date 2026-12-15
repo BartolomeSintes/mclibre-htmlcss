@@ -92,7 +92,7 @@
 
         <p>Algunos caracteres Unicode tienen tanto presentación texto como presentación emoji. Una de las dos es la predeterminada y la otra se selecciona añadiendo los selectores de presentación texto (&amp;#xfe0e;) o emoji (&amp;#xfe0f;)</p>
 
-        <p>En algunos casos, tanto Firefox como Chrome muestran correctamente todos los caracteres. En la primera línea del ejemplo siguiente se muestra un carácter que tiene presentación predeterminada emoji. En la segunda línea se muestran un carácter que tiene presentación predeterminada texto.</p>
+        <p>En la mayoría de los casos, tanto Firefox como Chrome muestran correctamente los caracteres. En la primera línea del ejemplo siguiente se muestra un carácter que tiene presentación predeterminada emoji. En la segunda línea se muestran un carácter que tiene presentación predeterminada texto.</p>
 
         <div class="filaflex">
           <div class="codigo">
@@ -109,13 +109,13 @@
 &lt;/p&gt;</code>
 </pre>
           </div>
-          <iframe src="../html/ejemplos/unicode/emoji-texto-1.html" style="height: 20em;"></iframe>
+          <iframe src="../html/ejemplos/unicode/emoji-texto-1.html" style="height: 17em;"></iframe>
           <div class="icono-enlace">
             <a href="../html/ejemplos/unicode/emoji-texto-1.html"><img src="../varios/iconos/icono-enlace.svg" alt="Enlace externo" title="Enlace externo" width="31" height="36"></a>
           </div>
         </div>
 
-        <p>En otros casos, Google Chrome no muestra correctamente la forma de presentación predeterminada (texto o emoji) correcta. En el ejemplo siguiente se muestran un carácter que tienen presentación predeterminada texto, pero Chrome lo muestra como emoji.</p>
+        <p>En algunos casos, Google Chrome no muestra correctamente la forma de presentación predeterminada (texto o emoji) correcta. En el ejemplo siguiente se muestran un carácter que tienen presentación predeterminada texto, pero Chrome lo muestra como emoji.</p>
 
         <div class="filaflex">
           <div class="icono-navegadores">
@@ -137,11 +137,11 @@
           </div>
         </div>
 
-        <p>En otros casos, Firefox muestra una representación en modo texto al añadir el selector de presentación texto (&amp;#xfe0e;), aunque ese emoji no tenga representación en modo texto.</p>
+        <p>En otros casos, tanto Firefox como Chrome muestran en Windows una representación en modo texto al añadir el selector de presentación texto (&amp;#xfe0e;), aunque ese emoji no tiene representación en modo texto. La culpa es tanto de los navegadores como de Windows, porque la fuente de emojis incluida en Windows incluye ese carácter en modo texto.</p>
 
         <div class="filaflex">
           <div class="icono-navegadores">
-            <img src="../varios/iconos/icono-gc.svg" alt="Correcto en Chrome" title="Correcto en Chrome" width="32" height="32">
+            <img src="../varios/iconos/icono-gc-X.svg" alt="Incorrecto en Chrome" title="Incorrecto en Chrome" width="44" height="32">
             <img src="../varios/iconos/icono-ff-X.svg" alt="Incorrecto en Firefox" title="Incorrecto en Firefox" width="44" height="32">
           </div>
           <div class="codigo">
@@ -156,28 +156,6 @@
           <iframe src="../html/ejemplos/unicode/emoji-texto-3.html" style="height: 12em;"></iframe>
           <div class="icono-enlace">
             <a href="../html/ejemplos/unicode/emoji-texto-3.html"><img src="../varios/iconos/icono-enlace.svg" alt="Enlace externo" title="Enlace externo" width="31" height="36"></a>
-          </div>
-        </div>
-
-        <p>En otros casos, Google Chrome no muestra la representación en modo texto al añadir el selector de presentación texto (&amp;#xfe0e;), ni aunque ese emoji tenga representación en modo texto.</p>
-
-        <div class="filaflex">
-          <div class="icono-navegadores">
-            <img src="../varios/iconos/icono-gc-X.svg" alt="Incorrecto en Chrome" title="Incorrecto en Chrome" width="44" height="32">
-            <img src="../varios/iconos/icono-ff.svg" alt="Correcto en Firefox" title="Correcto en Firefox" width="32" height="32">
-          </div>
-          <div class="codigo">
-            <pre>
-<code class="language-html">&lt;p&gt;
-  &amp;#x263a; &lt;span style="font-size: 300%"&gt;&amp;#x263a;&lt;/span&gt;
-  &amp;#x263a;&amp;#xfe0e; &lt;span style="font-size: 300%"&gt;&amp;#x263a;&amp;#xfe0e;&lt;/span&gt;
-  &amp;#x263a;&amp;#xfe0f; &lt;span style="font-size: 300%"&gt;&amp;#x263a;&amp;#xfe0f;&lt;/span&gt;
-&lt;/p&gt;</code>
-</pre>
-          </div>
-          <iframe src="../html/ejemplos/unicode/emoji-texto-4.html" style="height: 12em;"></iframe>
-          <div class="icono-enlace">
-            <a href="../html/ejemplos/unicode/emoji-texto-4.html"><img src="../varios/iconos/icono-enlace.svg" alt="Enlace externo" title="Enlace externo" width="31" height="36"></a>
           </div>
         </div>
       </section>
@@ -451,34 +429,6 @@
         <p class="mcl-captura">
           <img src="ejemplos/diferencias/formularios-input-color-datalist.png" alt="Captura control color con datalist en Firefox y Chrome" width="1074" height="400">
         </p>
-
-      </section>
-
-      <section id="formularios-input-time">
-        <h4 class="con-aside">Control de tipo hora: <span class="html-eti">&lt;input <span class="html-atri">type</span>=<span class="html-atri-valor">"time"</span>&gt;</span></h4>
-        <aside class="enlace-norma">
-          <p>
-            <a href="../html/html-formularios.html#control-input-time"><img src="../varios/iconos/icono-diferencias.svg" alt="Ir a la lección" title="Ir a la lección" width="32" height="32"></a>
-          </p>
-        </aside>
-
-        <p>Google Chrome muestra un control específico para seleccionar la hora, pero Firefox no lo hace.</p>
-
-        <div class="filaflex">
-          <div class="icono-navegadores">
-            <img src="../varios/iconos/icono-gc.svg" alt="Correcto en Chrome" title="Correcto en Chrome" width="32" height="32">
-            <img src="../varios/iconos/icono-ff-X.svg" alt="Incorrecto en Firefox" title="Incorrecto en Firefox" width="44" height="32">
-          </div>
-          <div class="codigo">
-            <pre><code class="language-html">Hora: &lt;input type="time" name="hora"&gt;</code></pre>
-          </div>
-          <iframe src="../html/ejemplos/formularios/formularios-time-1.html" style="height: 6em;"></iframe>
-          <div class="icono-enlace">
-            <a href="../html/ejemplos/formularios/formularios-time-1.html"><img src="../varios/iconos/icono-enlace.svg" alt="Enlace externo" title="Enlace externo" width="31" height="36"></a>
-          </div>
-        </div>
-
-        <p><strong>Nota</strong>: Desde Firefox 144 (publicado en octubre de 2025), la preferencia dom.forms.datetime.timepicker permite activar un control específico para seleccionar la hora [<a href="https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/144#experimental_web_features">Ref</a>].</p>
       </section>
 
       <section id="formularios-input-month">
@@ -964,7 +914,7 @@ p.oblique {
   </section>
 
   <footer>
-    <p class="ultmod">Última modificación de esta página: 16 de diciembre de 2025</p>
+    <p class="ultmod">Última modificación de esta página: 15 de diciembre de 2026</p>
 
     <p class="licencia">
       <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.es"><img src="../varios/iconos/icono-cc-by-sa.svg" alt="Licencia Creative Commons" title="Licencia Creative Commons BY-SA" width="120" height="42"></a><br>
